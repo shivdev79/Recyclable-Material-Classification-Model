@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Model files (large - add potatoes.h5 to Git LFS if needed)
+# Uncomment to exclude heavy model:
+# *.h5
+# *.keras
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+*.txt.log
+frontend_help.txt
+
+# Flask
+instance/
+.webassets-cache
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
